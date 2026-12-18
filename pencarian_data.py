@@ -40,4 +40,9 @@ def menu_cari_data(data_mahasiswa):
     else:
         print("Data Mahasiswa Tidak Ada")
 
-    
+def tampilkan_seluruh_data(data_mahasiswa):
+    print("===============================================")
+    print( "DATA SEMUA MAHASISWA")
+    print("===============================================")
+
+    if len(data_mahasiswa)
