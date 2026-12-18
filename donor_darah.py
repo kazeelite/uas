@@ -1,3 +1,4 @@
+#perhitungan dengan rumus Broca, tinggi - 100, dikurangi 10% untuk laki-laki dan 15% untuk perempuan.
 def hitung_bbi(tinggi, gender):
     dasar = tinggi - 100
     gender = gender.upper()
@@ -9,6 +10,7 @@ def hitung_bbi(tinggi, gender):
     return 0
 
 
+#menentukan status berat badan berdasarkan BBI dengan toleransi 10%
 def cek_status(tinggi, gender, berat):
     bbi = hitung_bbi(tinggi, gender)
     if bbi <= 0:
@@ -25,6 +27,7 @@ def cek_status(tinggi, gender, berat):
         return "Gemuk"
 
 
+
 def format_gender(gender):
     gender = gender.upper()
     if gender == "L":
@@ -36,7 +39,7 @@ def format_gender(gender):
 
 
 def rekomendasi_donor_darah(data_mahasiswa):
-    print("\nRekomendasi Donor Darah:")
+    print("\n Rekomendasi Donor Darah:")
 
     if not data_mahasiswa:
         print("Tidak ada data mahasiswa.")
@@ -52,7 +55,7 @@ def rekomendasi_donor_darah(data_mahasiswa):
             print("Golongan darah tidak valid!")
 
     calon_donor = []
-    for mhs in data_mahasiswa:  # Sudah diperbaiki dari data_dummy
+    for mhs in data_mahasiswa:  
         gol_mhs = mhs["gol_darah"].upper()
         status_bbi = cek_status(mhs["tinggi"], mhs["gender"], mhs["berat"])
 
@@ -64,18 +67,19 @@ def rekomendasi_donor_darah(data_mahasiswa):
     if not calon_donor:
         print("Tidak ada calon donor yang memenuhi kriteria.")
     else:
-        for i, (mhs, status_bbi) in enumerate(calon_donor, start=1):
+        i = 1
+        for (mhs, status_bbi) in calon_donor:
             print(f"{i}. {mhs['nama']}")
             print(f"  Nim: {mhs['nim']}")
             print(f"  Gender: {format_gender(mhs['gender'])}")
             print(f"  Golongan Darah: {mhs['gol_darah'].upper()}")
-            print(f"  Tinggi: {mhs['tinggi']} cm")  # Sudah dirapikan ke baris baru
+            print(f"  Tinggi: {mhs['tinggi']} cm")  
             print(f"  Berat: {mhs['berat']} kg")
             print(f"  Status BBI: {status_bbi}")
             print(f"  Nomor HP: {mhs['no_hp']}\n")
+            i += 1
 
     print("-" * 40)
     print(f"Jumlah calon donor: {len(calon_donor)}\n")
-    print("Kelayakan donor darah harus dikonfirmasi")
-    print("melalui pemeriksaan petugas kesehatan.")
+    print("Kelayakan donor darah harus dikonfirmasi melalui pemeriksaan petugas kesehatan.")
 
