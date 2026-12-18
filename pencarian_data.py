@@ -12,11 +12,11 @@ def tampilkan_detail_mahasiswa(mahasiswa)
     print (" DETAIL DATA DIRI MAHASISWA")
     print ("============================================")
 
-    print(f"NIM : {mahasiswa['nim']}")
-    print(f"Nama : {mahasiswa['nama']}")
-    print(f"Alamat : {mahasiswa['alamat']}")
-    print(f"Tanggal Lahir : {mahasiswa['tanggal_lahir']}")
-    print(f"Gender : {mahasiswa['gender']}")
+    print(f"NIM             : {mahasiswa['nim']}")
+    print(f"Nama            : {mahasiswa['nama']}")
+    print(f"Alamat          : {mahasiswa['alamat']}")
+    print(f"Tanggal Lahir   : {mahasiswa['tanggal_lahir']}")
+    print(f"Gender          : {mahasiswa['gender']}")
     print(f"Nomor HP        : {mahasiswa['no_hp']}")
     print(f"Golongan Darah  : {mahasiswa['golongan_darah']}")
     print(f"Tinggi Badan    : {mahasiswa['tinggi']} cm")
@@ -24,4 +24,4 @@ def tampilkan_detail_mahasiswa(mahasiswa)
 
     print("==============================================")
 
-    
+
