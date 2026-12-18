@@ -79,20 +79,3 @@ def rekomendasi_donor_darah(data_mahasiswa):
     print("Kelayakan donor darah harus dikonfirmasi")
     print("melalui pemeriksaan petugas kesehatan.")
 
-
-if __name__ == "__main__":
-    data_dummy = [
-        {
-            "nim": "M001", "nama": "Andi", "gender": "L",
-            "gol_darah": "A", "tinggi": 170, "berat": 63, "no_hp": "081234560001"
-        },
-        {
-            "nim": "M003", "nama": "Citra", "gender": "P",
-            "gol_darah": "A", "tinggi": 160, "berat": 51, "no_hp": "081234560003"
-        },
-        {
-            "nim": "M005", "nama": "Eko", "gender": "L",
-            "gol_darah": "A", "tinggi": 170, "berat": 90, "no_hp": "081234560005"
-        },
-    ]
-    rekomendasi_donor_darah(data_dummy)
