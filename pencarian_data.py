@@ -45,4 +45,15 @@ def tampilkan_seluruh_data(data_mahasiswa):
     print( "DATA SEMUA MAHASISWA")
     print("===============================================")
 
-    if len(data_mahasiswa)
+    if len(data_mahasiswa) == 0:
+        print("Data Mahasiswa Kosong")
+        return
+
+    for nomor, mahasiswa in enumerate(data_mahasiswa, start=1):
+        print(f"Data Mahasiswa ke-{nomor}")
+        tampilkan_detail_mahasiswa(mahasiswa)
+
+    print(f"Jumlah seluruh Mahasiswa : {len(data_mahasiswa)}")
+    print("===============================================")
+
+    
