@@ -25,3 +25,19 @@ def tampilkan_detail_mahasiswa(mahasiswa)
     print("==============================================")
 
 
+def menu_cari_data(data_mahasiswa):
+    print("==============================================")
+    print(" CARI DATA MAHASIWA BERDASAR NIM")
+    print("===============================================")
+
+    nim = input("Masukkan NIM Mahasiswa : ").strip()
+
+    mahasiswa = cari_mahasiswa(data_mahasiswa, nim)
+
+    if mahasiswa is not None:
+        print("Data Mahasiswa Tersedia")
+        tampilkan_detail_mahasiswa(mahasiswa)
+    else:
+        print("Data Mahasiswa Tidak Ada")
+
+    
