@@ -99,7 +99,7 @@ def tambah_data(data_mahasiswa):
         if nim == "":
             print("NIM tidak boleh kosong!")
             continue
-        
+
         nim_ada = False
 
         for mahasiswa in data_mahasiswa:
@@ -120,3 +120,74 @@ def tambah_data(data_mahasiswa):
 
     print("\nData mahasiswa berhasil ditambahkan!")
 
+def hapus_data(data_mahasiswa):
+    print("\n=== HAPUS DATA MAHASISWA ===")
+
+    nim = input("Masukkan NIM: ").strip()
+
+    mahasiswa_ditemukan = None
+
+    for mahasiswa in data_mahasiswa:
+        if mahasiswa["nim"] == nim:
+            mahasiswa_ditemukan = mahasiswa
+            break
+
+    if mahasiswa_ditemukan is None:
+        print("Data mahasiswa tidak ditemukan!")
+        return
+
+    # Menampilkan identitas mahasiswa
+    print("\nData ditemukan.")
+    print("NIM  :", mahasiswa_ditemukan["nim"])
+    print("Nama :", mahasiswa_ditemukan["nama"])
+
+    konfirmasi = input(
+        "\nYakin ingin menghapus data? (y/n): "
+    ).lower()
+
+    if konfirmasi == "y":
+        data_mahasiswa.remove(mahasiswa_ditemukan)
+        print("Data mahasiswa berhasil dihapus!")
+
+    elif konfirmasi == "n":
+        print("Penghapusan dibatalkan.")
+
+    else:
+        print("Pilihan tidak valid. Data tidak dihapus.")
+
+
+
+def edit_data(data_mahasiswa):
+    print("\n=== EDIT DATA MAHASISWA ===")
+
+    nim = input("Masukkan NIM: ").strip()
+
+    mahasiswa_ditemukan = None
+
+    for mahasiswa in data_mahasiswa:
+        if mahasiswa["nim"] == nim:
+            mahasiswa_ditemukan = mahasiswa
+            break
+
+    if mahasiswa_ditemukan is None:
+        print("Data mahasiswa tidak ditemukan!")
+        return
+
+    print("\nData ditemukan.")
+    print("NIM             :", mahasiswa_ditemukan["nim"])
+    print("Nama lama       :", mahasiswa_ditemukan["nama"])
+    print("Alamat lama     :", mahasiswa_ditemukan["alamat"])
+    print("Tanggal lahir   :", mahasiswa_ditemukan["tanggal_lahir"])
+    print("Gender          :", mahasiswa_ditemukan["gender"])
+    print("Nomor HP lama   :", mahasiswa_ditemukan["no_hp"])
+    print("Golongan darah  :", mahasiswa_ditemukan["golongan_darah"])
+    print("Tinggi badan    :", mahasiswa_ditemukan["tinggi"], "cm")
+    print("Berat badan     :", mahasiswa_ditemukan["berat"], "kg")
+
+    print("\nMasukkan data baru:")
+
+    data_baru = input_data_mahasiswa()
+
+    mahasiswa_ditemukan.update(data_baru)
+
+    print("\nData mahasiswa berhasil diperbarui!")
