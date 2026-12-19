@@ -7,7 +7,7 @@ def cari_mahasiswa(data_mahasiswa, nim):
 
         return None
 
-def tampilkan_detail_mahasiswa(mahasiswa)
+def tampilkan_detail_mahasiswa(mahasiswa):
     print ("===========================================")
     print (" DETAIL DATA DIRI MAHASISWA")
     print ("============================================")
