@@ -3,7 +3,6 @@ from pencarian_data import menu_cari_data, tampilkan_seluruh_data
 from donor_darah import rekomendasi_donor_darah
 from ulang_tahun import menu_ulang_tahun
 
-# Menyimpan seluruh data mahasiswa
 data_mahasiswa = []
 
 while True:
