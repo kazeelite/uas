@@ -56,7 +56,7 @@ def rekomendasi_donor_darah(data_mahasiswa):
 
     calon_donor = []
     for mhs in data_mahasiswa:  
-        gol_mhs = mhs["gol_darah"].upper()
+        gol_mhs = mhs["golongan_darah"].upper()
         status_bbi = cek_status(mhs["tinggi"], mhs["gender"], mhs["berat"])
 
         if gol_mhs == golongan and status_bbi == "Ideal":
@@ -72,7 +72,7 @@ def rekomendasi_donor_darah(data_mahasiswa):
             print(f"{i}. {mhs['nama']}")
             print(f"  Nim: {mhs['nim']}")
             print(f"  Gender: {format_gender(mhs['gender'])}")
-            print(f"  Golongan Darah: {mhs['gol_darah'].upper()}")
+            print(f"  Golongan Darah: {mhs['golongan_darah'].upper()}")
             print(f"  Tinggi: {mhs['tinggi']} cm")  
             print(f"  Berat: {mhs['berat']} kg")
             print(f"  Status BBI: {status_bbi}")
