@@ -1,4 +1,4 @@
-from manajemen_data import tambah_data, hapus_data, edit_data
+from managemen_data import tambah_data, hapus_data, edit_data
 from ulang_tahun import menu_ulang_tahun
 
 data_mahasiswa = []
