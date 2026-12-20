@@ -5,7 +5,7 @@ def cari_mahasiswa(data_mahasiswa, nim):
         if mahasiswa["nim"].strip().upper() == nim:
             return mahasiswa
 
-        return None
+    return None
 
 def tampilkan_detail_mahasiswa(mahasiswa):
     print ("===========================================")
