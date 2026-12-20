@@ -1,4 +1,5 @@
 from manajemen_data import tambah_data, hapus_data, edit_data
+from ulang_tahun import menu_ulang_tahun
 
 data_mahasiswa = []
 
@@ -24,6 +25,9 @@ while True:
 
     elif pilihan == "3":
         edit_data(data_mahasiswa)
+
+    elif pilihan == "7":
+        menu_ulang_tahun(data_mahasiswa)
 
     elif pilihan == "8":
         print("Terima kasih telah menggunakan aplikasi!")
