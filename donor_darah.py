@@ -55,12 +55,12 @@ def rekomendasi_donor_darah(data_mahasiswa):
             print("Golongan darah tidak valid!")
 
     calon_donor = []
-    for mhs in data_mahasiswa:  
-        gol_mhs = mhs["golongan_darah"].upper()
-        status_bbi = cek_status(mhs["tinggi"], mhs["gender"], mhs["berat"])
+    for mahasiswa in data_mahasiswa:  
+        gol_mahasiswa = mahasiswa["golongan_darah"].upper()
+        status_bbi = cek_status(mahasiswa["tinggi"], mahasiswa["gender"], mahasiswa["berat"])
 
-        if gol_mhs == golongan and status_bbi == "Ideal":
-            calon_donor.append((mhs, status_bbi))
+        if gol_mahasiswa == golongan and status_bbi == "Ideal":
+            calon_donor.append((mahasiswa, status_bbi))
 
     print("\nDaftar calon donor berdasarkan kriteria:")
 
@@ -68,15 +68,15 @@ def rekomendasi_donor_darah(data_mahasiswa):
         print("Tidak ada calon donor yang memenuhi kriteria.")
     else:
         i = 1
-        for (mhs, status_bbi) in calon_donor:
-            print(f"{i}. {mhs['nama']}")
-            print(f"  Nim: {mhs['nim']}")
-            print(f"  Gender: {format_gender(mhs['gender'])}")
-            print(f"  Golongan Darah: {mhs['golongan_darah'].upper()}")
-            print(f"  Tinggi: {mhs['tinggi']} cm")  
-            print(f"  Berat: {mhs['berat']} kg")
+        for (mahasiswa, status_bbi) in calon_donor:
+            print(f"{i}. {mahasiswa['nama']}")
+            print(f"  Nim: {mahasiswa['nim']}")
+            print(f"  Gender: {format_gender(mahasiswa['gender'])}")
+            print(f"  Golongan Darah: {mahasiswa['golongan_darah'].upper()}")
+            print(f"  Tinggi: {mahasiswa['tinggi']} cm")  
+            print(f"  Berat: {mahasiswa['berat']} kg")
             print(f"  Status BBI: {status_bbi}")
-            print(f"  Nomor HP: {mhs['no_hp']}\n")
+            print(f"  Nomor HP: {mahasiswa['no_hp']}\n")
             i += 1
 
     print("-" * 40)
