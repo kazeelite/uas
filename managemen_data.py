@@ -135,7 +135,6 @@ def hapus_data(data_mahasiswa):
         print("Data mahasiswa tidak ditemukan!")
         return
 
-    # Menampilkan identitas mahasiswa
     print("\nData ditemukan.")
     print("NIM  :", mahasiswa_ditemukan["nim"])
     print("Nama :", mahasiswa_ditemukan["nama"])
